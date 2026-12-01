@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_screen">16dp</dimen>
+    <dimen name="padding_card">12dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="foto_profil_size">64dp</dimen>
+    <dimen name="potato_frame_size">260dp</dimen>
+    <dimen name="text_nama_size">18sp</dimen>
+    <dimen name="text_nim_size">14sp</dimen>
+    <dimen name="text_checkbox_size">14sp</dimen>
+</resources>

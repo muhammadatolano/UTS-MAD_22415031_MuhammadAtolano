@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="color_primary">#1E3A8A</color>
+    <color name="color_accent">#2563EB</color>
+    <color name="bg_screen">#F8FAFC</color>
+    <color name="bg_card_identitas">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
 </resources>

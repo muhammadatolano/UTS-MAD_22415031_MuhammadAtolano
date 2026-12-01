@@ -1,3 +1,27 @@
 <resources>
-    <string name="app_name">MrPotatoo</string>
+    <string name="app_name">MrPotato</string>
+    <string name="nama_mahasiswa">Muhammad Atolano</string>
+    <string name="nim_mahasiswa">NIM: 22415031</string>
+    <string name="desc_foto_profil">Foto Profil Mahasiswa</string>
+    <string name="desc_bagian_potato">Bagian tubuh MrPotato</string>
+
+    <!-- Label CheckBox -->
+    <string name="cb_hat">Topi (Hat)</string>
+    <string name="cb_eyebrows">Alis (Eyebrows)</string>
+    <string name="cb_eyes">Mata (Eyes)</string>
+    <string name="cb_glasses">Kacamata (Glasses)</string>
+    <string name="cb_nose">Hidung (Nose)</string>
+    <string name="cb_ears">Telinga (Ears)</string>
+    <string name="cb_mustache">Kumis (Mustache)</string>
+    <string name="cb_mouth">Mulut (Mouth)</string>
+    <string name="cb_arms">Tangan (Arms)</string>
+    <string name="cb_shoes">Sepatu (Shoes)</string>
+
+    <!-- Tombol Bonus (+5) -->
+    <string name="btn_show_all">Tampilkan Semua</string>
+    <string name="btn_hide_all">Sembunyikan Semua</string>
+
+    <!-- Format Pesan Toast -->
+    <string name="toast_tampil">%1$s ditampilkan</string>
+    <string name="toast_sembunyi">%1$s disembunyikan</string>
 </resources>
