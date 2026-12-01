@@ -1,3 +1,5 @@
+// UTS Pengembangan Aplikasi Mobile - Muhammad Atolano (22415031)
+
 plugins {
     alias(libs.plugins.android.application)
 }
