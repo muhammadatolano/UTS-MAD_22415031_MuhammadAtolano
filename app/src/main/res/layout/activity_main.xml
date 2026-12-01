@@ -1,19 +1,253 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+    android:id="@+id/rootLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    android:orientation="horizontal"
+    android:padding="@dimen/padding_screen"
     tools:context=".MainActivity">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+    <!-- Kontainer Vertikal Utama di dalam Root Horizontal -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical">
 
+        <!-- 1. BAGIAN IDENTITAS (Nested LinearLayout) -->
+        <LinearLayout
+            android:id="@+id/layoutIdentitas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/bg_card_identitas"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/padding_card">
+
+            <ImageView
+                android:id="@+id/imgProfil"
+                android:layout_width="@dimen/foto_profil_size"
+                android:layout_height="@dimen/foto_profil_size"
+                android:contentDescription="@string/desc_foto_profil"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_profil" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/margin_small"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvNama"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/nama_mahasiswa"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/text_nama_size"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvNim"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/nim_mahasiswa"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="@dimen/text_nim_size" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 2. TUMPUKAN GAMBAR MR. POTATO (FrameLayout) -->
+        <!-- Urutan penulisan menentukan layer: paling atas di XML = paling belakang di layar -->
+        <FrameLayout
+            android:id="@+id/framePotato"
+            android:layout_width="@dimen/potato_frame_size"
+            android:layout_height="@dimen/potato_frame_size"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/margin_small"
+            android:layout_marginBottom="@dimen/margin_small">
+
+            <ImageView
+                android:id="@+id/imgBody"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/body" />
+
+            <ImageView
+                android:id="@+id/imgShoes"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/shoes" />
+
+            <ImageView
+                android:id="@+id/imgArms"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/arms" />
+
+            <ImageView
+                android:id="@+id/imgEars"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/ears" />
+
+            <ImageView
+                android:id="@+id/imgEyes"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/eyes" />
+
+            <ImageView
+                android:id="@+id/imgMouth"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/mouth" />
+
+            <ImageView
+                android:id="@+id/imgEyebrows"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/eyebrows" />
+
+            <ImageView
+                android:id="@+id/imgNose"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/nose" />
+
+            <ImageView
+                android:id="@+id/imgMustache"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/mustache" />
+
+            <ImageView
+                android:id="@+id/imgGlasses"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/glasses" />
+
+            <ImageView
+                android:id="@+id/imgHat"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_bagian_potato"
+                android:src="@drawable/hat" />
+        </FrameLayout>
+
+        <!-- 3. DAFTAR CHECKBOX 2 KOLOM -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Kolom Kiri -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <CheckBox
+                    android:id="@+id/cbHat"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_hat" />
+
+                <CheckBox
+                    android:id="@+id/cbNose"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_nose" />
+
+                <CheckBox
+                    android:id="@+id/cbArms"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_arms" />
+
+                <CheckBox
+                    android:id="@+id/cbEyes"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_eyes" />
+
+                <CheckBox
+                    android:id="@+id/cbGlasses"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_glasses" />
+            </LinearLayout>
+
+            <!-- Kolom Kanan -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <CheckBox
+                    android:id="@+id/cbEyebrows"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_eyebrows" />
+
+                <CheckBox
+                    android:id="@+id/cbEars"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_ears" />
+
+                <CheckBox
+                    android:id="@+id/cbMouth"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_mouth" />
+
+                <CheckBox
+                    android:id="@+id/cbMustache"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_mustache" />
+
+                <CheckBox
+                    android:id="@+id/cbShoes"
+                    style="@style/StyleCheckBoxPotato"
+                    android:text="@string/cb_shoes" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 4. TOMBOL BONUS (+5 POIN) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnShowAll"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/margin_small"
+                android:layout_weight="1"
+                android:backgroundTint="@color/color_primary"
+                android:text="@string/btn_show_all"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/btnHideAll"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="@color/text_secondary"
+                android:text="@string/btn_hide_all"
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+    </LinearLayout>
 </LinearLayout>
